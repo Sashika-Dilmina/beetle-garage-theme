@@ -236,3 +236,9 @@ Beetle Garage Theme/
 | Icons didn't change | Restart Explorer, or sign out and back in. Windows caches icons. |
 | "All done!" never shows | The hooks only work in **new** Claude Code sessions, and only if you said yes to them during install. |
 | Script won't run | See the note under [Quick install](#quick-install) about `-ExecutionPolicy Bypass` and unblocking the zip. |
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 Sashika Dilmina. The Mond Rainmeter skin, Windhawk and Rainmeter belong to their own authors and aren't part of this repo.
